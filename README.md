@@ -2,6 +2,8 @@
 
 Flashcard untuk menghafal apa saja (istilah, kosakata, rumus, perintah Git) dengan **sistem kotak Leitner**.
 
+**Demo:** https://kartu-hafalan-mu.vercel.app (Vercel)
+
 ## Cara kerja
 Jawab "hafal", kartu pindah ke kotak berikutnya dan muncul lagi makin jarang (tiap sesi, 1 hari, 3 hari, 1 minggu, 2 minggu). Jawab "belum", kartu kembali ke kotak 1 dan diulang di sesi yang sama.
 
